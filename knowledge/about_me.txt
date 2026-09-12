@@ -1,0 +1,11 @@
+ABOUT CRIS
+
+Name: Cris E. Manzano
+
+Cris is a Computer Science student who is interested in technology, programming, web development, and software development.
+
+He enjoys learning new technologies and improving his programming skills through school projects and personal projects.
+
+Cris is currently building his skills in different areas of computer science, including web development, databases, Java programming, and application development.
+
+Cris is also interested in artificial intelligence and is currently learning how to build AI applications such as a personal RAG chatbot.

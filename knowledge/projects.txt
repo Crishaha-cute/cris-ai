@@ -1,0 +1,29 @@
+PROJECTS
+
+PERSONAL PORTFOLIO
+
+Cris has a personal portfolio website that showcases his background, education, skills, certificates, interests, and projects.
+
+EMERGENCY TRACKING SYSTEM
+
+Cris has worked on an Emergency Tracking System using JavaFX and MySQL.
+
+The system includes different user roles such as USER, RESPONDER, and ADMIN.
+
+The project uses the MVC architecture and includes features such as login, dashboards, emergency reporting, notifications, account management, and responder-related functions.
+
+QUIZ WEB APPLICATION
+
+Cris has also worked on a quiz web application.
+
+The application supports different question types including multiple choice, identification, and true or false questions.
+
+It also uses different difficulty levels with different scores.
+
+AI CHATBOT
+
+Cris is currently building a personal AI chatbot called Cris AI.
+
+The chatbot uses FastAPI, Python, Gemini, and a personal knowledge base.
+
+The goal of Cris AI is to answer questions about Cris using information stored in his knowledge files.
