@@ -2,6 +2,8 @@ from pathlib import Path
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 from dotenv import load_dotenv
 from google import genai
@@ -130,8 +132,14 @@ def retrieve_knowledge(question, top_k=3):
 @app.get("/")
 def home():
 
+    return FileResponse(BASE_DIR / "frontend" / "index.html")
+
+
+@app.get("/health")
+def health():
+
     return {
-        "message": "Cris AI is running!"
+        "status": "ok"
     }
 
 
@@ -208,3 +216,10 @@ USER QUESTION:
         return {
             "error": str(e)
         }
+
+
+app.mount(
+    "/",
+    StaticFiles(directory=BASE_DIR / "frontend"),
+    name="frontend"
+)
