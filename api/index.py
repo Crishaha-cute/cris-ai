@@ -1,4 +1,6 @@
 from pathlib import Path
+from collections import Counter
+import re
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -7,11 +9,8 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 from dotenv import load_dotenv
 from google import genai
-from sentence_transformers import SentenceTransformer
-import faiss
 import pickle
 import os
-import numpy as np
 
 
 # =========================
@@ -52,24 +51,8 @@ client = genai.Client(
 
 
 # =========================
-# RAG
+# KNOWLEDGE BASE
 # =========================
-
-print("Loading embedding model...")
-
-embedding_model = SentenceTransformer(
-    "all-MiniLM-L6-v2"
-)
-
-print("Embedding model loaded!")
-
-
-print("Loading FAISS vector database...")
-
-index = faiss.read_index(
-    str(BASE_DIR / "vector_db" / "knowledge.index")
-)
-
 
 with open(
     BASE_DIR / "vector_db" / "chunks.pkl",
@@ -80,6 +63,24 @@ with open(
 
 
 print(f"Loaded {len(chunks)} knowledge chunks!")
+
+STOP_WORDS = {
+    "a", "about", "am", "an", "and", "are", "as", "at", "be", "can",
+    "do", "for", "from", "how", "i", "in", "is", "it", "me", "my",
+    "of", "on", "or", "that", "the", "to", "what", "when", "where",
+    "which", "who", "why", "with", "your", "you"
+}
+
+
+def tokenize(text):
+
+    return [
+        word for word in re.findall(r"[a-z0-9]+", text.lower())
+        if word not in STOP_WORDS
+    ]
+
+
+CHUNK_TOKENS = [Counter(tokenize(chunk["text"])) for chunk in chunks]
 
 
 # =========================
@@ -96,33 +97,27 @@ class ChatRequest(BaseModel):
 
 def retrieve_knowledge(question, top_k=3):
 
-    question_embedding = embedding_model.encode(
-        [question],
-        normalize_embeddings=True
-    )
-
-    scores, indices = index.search(
-        np.array(question_embedding),
-        top_k
-    )
+    question_tokens = Counter(tokenize(question))
+    if not question_tokens:
+        return []
 
     results = []
 
-    for score, index_number in zip(
-        scores[0],
-        indices[0]
-    ):
+    for chunk, chunk_tokens in zip(chunks, CHUNK_TOKENS):
 
-        if index_number == -1:
-            continue
+        overlap = sum(
+            min(count, chunk_tokens[token])
+            for token, count in question_tokens.items()
+        )
+        score = overlap / sum(question_tokens.values())
 
         results.append({
-            "text": chunks[index_number]["text"],
-            "source": chunks[index_number]["source"],
+            "text": chunk["text"],
+            "source": chunk["source"],
             "score": float(score)
         })
 
-    return results
+    return sorted(results, key=lambda result: result["score"], reverse=True)[:top_k]
 
 
 # =========================
