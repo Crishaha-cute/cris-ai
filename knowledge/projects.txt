@@ -4,6 +4,8 @@ PERSONAL PORTFOLIO
 
 Cris has a personal portfolio website that showcases his background, education, skills, certificates, interests, and projects.
 
+The portfolio is intended to show Cris's programming activities, personal work, learning progress, and professional interests.
+
 EMERGENCY TRACKING SYSTEM
 
 Cris has worked on an Emergency Tracking System using JavaFX and MySQL.

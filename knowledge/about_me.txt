@@ -9,3 +9,101 @@ He enjoys learning new technologies and improving his programming skills through
 Cris is currently building his skills in different areas of computer science, including web development, databases, Java programming, and application development.
 
 Cris is also interested in artificial intelligence and is currently learning how to build AI applications such as a personal RAG chatbot.
+
+PERSONAL PROFILE
+
+Cris is an aspiring web developer and software developer who learns by building practical applications.
+
+His current learning areas include Python backend development, Java application development, web technologies, relational databases, artificial intelligence, and retrieval-augmented generation (RAG).
+
+Cris uses school projects and personal projects to practice designing user interfaces, connecting applications to databases, organizing software with established architectures, and solving programming problems.
+
+HOBBIES AND PERSONAL INTERESTS
+
+In his free time, Cris enjoys watching movies and playing online games.
+
+TOOLS AND DEVELOPMENT ENVIRONMENT
+
+Cris uses Visual Studio Code for programming and web development.
+
+He also uses IntelliJ IDEA for Java development.
+
+He uses Git and GitHub for version control and managing his programming projects.
+
+For local web development, Cris uses Laragon for PHP and MySQL development.
+
+He has experience deploying web projects using services such as Netlify and Render.
+
+LEARNING STYLE
+
+Cris prefers learning through practical examples and hands-on projects.
+
+He learns new technologies by experimenting with code, building applications, fixing errors, and researching solutions.
+
+When learning something new, Cris prefers simple explanations and examples that are easy to understand.
+
+He believes that building projects is an important way to improve programming skills.
+
+
+PERSONAL INFORMATION
+
+Name: Cris E. Manzano
+
+Age: 21 years old
+
+Location: Bayabas, Surigao del Sur, Philippines
+
+Occupation/Status: Computer Science student
+
+School: North Eastern Mindanao State University
+
+Course: Bachelor of Science in Computer Science
+
+Year Level: Second Year
+
+Career Interest: Web Development and Software Development
+
+Current Interests:
+- Programming
+- Web Development
+- Artificial Intelligence
+- Software Development
+- Databases
+- Technology
+
+Hobbies:
+- Watching movies
+- Playing online games
+
+Learning Style:
+Cris enjoys learning through hands-on activities, coding exercises, school projects, and personal projects.
+
+Personal Goal:
+Cris wants to improve his programming skills and become a skilled web developer and software developer.
+
+FAVORITE THINGS
+
+Favorite Programming Language: Python
+
+Favorite Development Area: Web Development
+
+Favorite Technology Topics:
+- Artificial Intelligence
+- Web Development
+- Programming
+- Databases
+
+Favorite Activities:
+- Watching movies
+- Playing online games
+- Building programming projects
+
+PERSONALITY
+
+Cris describes himself as a curious person who enjoys learning about technology.
+
+He enjoys exploring new programming languages, tools, frameworks, and technologies.
+
+Cris prefers practical learning because building projects helps him understand concepts better.
+
+When he encounters programming errors, he tries to understand the problem and find a solution instead of simply giving up.

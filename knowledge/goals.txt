@@ -1,0 +1,12 @@
+(GOALS)
+
+Cris's current goals include:
+
+- Improving his programming skills through school and personal projects.
+- Becoming more capable in web development and software development.
+- Learning how to build practical artificial intelligence applications.
+- Learning more about retrieval-augmented generation (RAG) systems.
+- Improving his knowledge of databases and application development.
+- Continuing to learn new technologies and strengthen his problem-solving skills.
+
+Cris is currently building a personal RAG chatbot as part of his artificial intelligence learning journey.

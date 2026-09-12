@@ -1,0 +1,5 @@
+(CERTIFICATES)
+
+No certificates have been listed in Cris's knowledge base yet.
+
+The chatbot should not claim that Cris holds a certificate unless certificate details are added here.
