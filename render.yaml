@@ -2,7 +2,7 @@ services:
   - type: web
     name: cris-ai
     runtime: python
-    buildCommand: pip install -r requirements.txt
+    buildCommand: pip install -r requirements.txt && python build_index.py
     startCommand: uvicorn api.index:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /health
     envVars:

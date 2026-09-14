@@ -59,7 +59,7 @@ School: North Eastern Mindanao State University
 
 Course: Bachelor of Science in Computer Science
 
-Year Level: Second Year
+Year Level: Third Year
 
 Career Interest: Web Development and Software Development
 
